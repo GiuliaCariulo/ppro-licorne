@@ -39,6 +39,6 @@
   },
   "dependencies": {
     "bootstrap": "^5.3.3",
-    "swiper": "^6.8.4"
+    "swiper": "^12.1.2"
   }
 }
